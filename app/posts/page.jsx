@@ -12,7 +12,7 @@ async function postsPage() {
   const postsJSX = posts.map((post) => {
     return (
       <Link
-        href={`/posts/${post.Id}`}
+        href={`/posts/${post.id}`}
         style={{
           width: "70%",
         }}
