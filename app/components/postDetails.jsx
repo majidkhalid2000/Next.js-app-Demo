@@ -29,7 +29,6 @@ async function PostDetails({ postId }) {
         }}
       >
         <h1>
-          {" "}
           {postId} - {post.title}
         </h1>
         <hr />
